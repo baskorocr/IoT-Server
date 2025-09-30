@@ -1,0 +1,3 @@
+# Add these libraries in Wokwi:
+# 1. ArduinoJson by Benoit Blanchon
+# 2. DHT sensor library by Adafruit
