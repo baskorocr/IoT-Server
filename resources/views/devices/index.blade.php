@@ -39,6 +39,11 @@
                             <div class="flex space-x-2">
                                 <a href="{{ route('devices.show', $device) }}" class="text-blue-600 hover:text-blue-900 text-sm">View</a>
                                 <a href="{{ route('devices.edit', $device) }}" class="text-green-600 hover:text-green-900 text-sm">Edit</a>
+                                <form method="POST" action="{{ route('devices.destroy', $device) }}" class="inline" onsubmit="return confirm('Are you sure?')">
+                                    @csrf
+                                    @method('DELETE')
+                                    <button type="submit" class="text-red-600 hover:text-red-900 text-sm">Delete</button>
+                                </form>
                             </div>
                         </div>
                         @endforeach
